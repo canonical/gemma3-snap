@@ -63,7 +63,6 @@ jobs:
           {
             "job-queue": "202203-30094",
             "provision-data": "distro: noble",
-            "snap-connections": "process-control",
             "select-engine": "amd-gpu",
             "test-chat-tps": true,
             "expected-tps": 10,
